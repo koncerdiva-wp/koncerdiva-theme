@@ -1,115 +1,68 @@
-=== Koncerdiva ===
-Contributors: koncerdiva
-Requires at least: 6.0
-Tested up to: 7.2
-Requires PHP: 8.2
-Stable tag: 1.1.1
-License: GPLv2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
+# Koncerdiva: the free WordPress theme for live music
 
-A theme for venues, artists and organizers: a clear program of what's on, with ready-made layouts and no page builder needed.
+**Your gigs deserve better than a blog post.** Koncerdiva turns WordPress into a real concert website: for music venues, bands, artists, DJs and promoters. Add a show, and it appears on your homepage, in your program, on the artist's page and on the venue's page. When the night is over, it's marked as past by itself.
 
-== Description ==
+No page builder. No code. No cost.
 
-Koncerdiva is a theme for anyone with a program to show: concert venues, clubs, festivals, musicians, DJs, comedy nights, sports teams and venues.
+### [⬇ Download the latest version](https://github.com/koncerdiva-wp/koncerdiva-theme/releases/latest)
 
-It comes with ready-made layouts for the homepage, single events, performers and venues, and you choose between them in Appearance → Customize → Koncerdiva. Colors, fonts and corner style are set there too, with a live preview and automatic contrast checking so text stays readable.
+![Koncerdiva, a free WordPress theme for music venues, bands and DJs](screenshot.jpg)
 
-Events, performers and venues are added with the free companion plugin, Koncerdiva Core. The theme suggests it after activation. Without the plugin, Koncerdiva works as a clean theme for ordinary pages and posts.
+## Made for the people behind the show
 
-== Installation ==
+- **Music venues and clubs:** a clear program of what's on, with a page for every concert.
+- **Bands, artists and DJs:** a gig list that leads with the city, then the venue and the support act.
+- **Concert promoters:** all your shows, artists and venues in one place.
 
-1. In your admin panel, go to Appearance > Themes and click the Add New button.
-2. Click Upload Theme, choose the zip file and click Install Now.
-3. Click Activate.
-4. Install and activate the Koncerdiva Core plugin to add events, performers and venues.
-5. Go to Appearance → Customize → Koncerdiva to choose layouts, colors and fonts. In the Koncerdiva Hub you can load sample events to see the theme with content.
+## Everything a gig needs
 
-== Frequently Asked Questions ==
+- **Real events, not static pages.** Date, doors, start time, venue, price and ticket link each have their own field.
+- **A ticket button that knows what's going on.** On sale, few tickets left, sold out, waitlist, tickets at the door or free entry.
+- **"On sale soon".** Set the date and time, and the button switches to Buy tickets by itself.
+- **Add to calendar.** Fans save the show to Google, Apple or Outlook in two clicks.
+- **A countdown** to your next big night. Don't like countdowns? Switch it off.
+- **Artist pages** with photo, bio, genres and upcoming shows.
+- **Venue pages** with address, directions, capacity and what's on there.
+- **Canceled or postponed?** Change the status and everyone can see it.
+- **A ticket bar on phones** that keeps the ticket button within reach.
 
-= Do I need the Koncerdiva Core plugin? =
+## Looks like you, not like a template
 
-You need it for events, performers and venues. The theme works without it, but then it only shows ordinary pages and posts.
+- **Ready-made layouts:** 3 for the homepage, 3 for event pages and 2 for artist pages. Pick one and you're done.
+- **Your colors:** start with Dark, Light or High contrast, or use your own. Koncerdiva warns you when text gets hard to read.
+- **4 font pairs:** Modern, Poster, Editorial and Classic. The fonts are included in the theme, so your visitors' browsers don't have to fetch them from Google.
+- **Live preview:** see every change on your real site before you publish it.
 
-= Does it work with the block editor? =
+## Get started in 5 minutes
 
-Yes. Pages and posts are written in the block editor, and the editor uses the same fonts and colors as your site.
+1. **Download** `koncerdiva.zip` from the [latest release](https://github.com/koncerdiva-wp/koncerdiva-theme/releases/latest).
+2. In WordPress, go to **Appearance → Themes → Add New Theme → Upload Theme**. Choose the zip, install and activate it.
+3. Install the free plugin **[Koncerdiva Core](https://wordpress.org/plugins/koncerdiva-core/)**. It adds the events, artists and venues.
+4. Open **Koncerdiva** in the menu and click **Load sample events** to see your site filled with shows. You can remove them again just as easily.
+5. Pick your layouts, colors and fonts in **Appearance → Customize**.
 
-== Changelog ==
+**You need:** WordPress 6.0 or newer and PHP 8.2 or newer.
 
-= 1.1.1 =
-* Layouts have their own panel in the Customizer, "Koncerdiva layouts", with a section per kind of page (Homepage, Single event, Performer pages, Event lists). Opening a section shows a page of that kind in the preview, and settings that don't apply to your choice are hidden.
+## Good to know
 
-= 1.1.0 =
-* All theme settings (colors, fonts, corner style, layouts) are now in the Customizer (Appearance → Customize → Koncerdiva), with a live preview of the real site. "Color the logo automatically" is under Site Identity, next to the logo.
-* On phones, a ticket bar stays at the bottom of the event page, so tickets are always one tap away.
-* Add to calendar under the ticket button: Google Calendar, Apple Calendar and Outlook (with Koncerdiva Core 1.1.0).
-* "On sale soon": before tickets go on sale, the ticket button shows the on-sale date and switches to Buy tickets by itself (with Koncerdiva Core 1.1.0).
-* Countdown to the featured event on the homepage (days, hours, minutes; "Today" on the day). Can be switched off in Customize → Koncerdiva → Layouts.
-* Hooks for add-ons: more layouts in the Customizer, a spot next to the logo in the header, and the items of the default menu.
-* Performer pages show the performer's genres (with Koncerdiva Core 1.1.0).
-* The header stays at the top while you scroll. On a performer page in the Hero layout it lies on the photo and turns white; add-ons can do the same on their photo pages.
-* "Color the logo automatically" (Customize → Site Identity): a one-color logo takes the text or accent color, and turns white on a photo.
-* Menus show submenus: the header menu and the footer menu show child items (one level). In the header they open as a dropdown with the mouse, the keyboard or a tap; on phones they are listed under their parent.
-* The phone menu keeps keyboard focus inside it while it is open, shows a close (X) button, and closes with Escape.
-* Very long titles and words wrap, and embeds and code blocks fit the screen, instead of making the page wider than the screen.
-* The "Install Koncerdiva Core" notice can be dismissed.
-* Text now in American English.
-* Add-ons can put a small label after a layout's name in the Customizer.
-* Add-ons can add a line right after an event's title (all three event layouts).
-* Split event layout: a wide photo (wider than tall) is shown whole instead of cropped to the poster frame.
-* The keyboard focus ring, outline buttons, quote bars and the sticky-post edge use the readable accent color, so they stay visible in every color theme.
-* The color settings warn when buttons or labels are hard to see on the background (own colors).
-* "Events are listed by" (Customize → Koncerdiva → Layouts): Event name (venues, festivals) or Place (bands, artists, DJs: the city leads, with the venue and support act under it).
-* The homepage's "See all" button only shows when What's on has more events than the homepage lists.
-* Hook for add-ons: a spot in the footer after the footer menu.
-* Fixed: a page chosen as the homepage under Settings → Reading is now shown as the homepage (the Koncerdiva homepage layouts are used with "Your latest posts").
+**Is it really free?**
+Yes. Koncerdiva and Koncerdiva Core are free and open source (GPL). Use them on as many sites as you like.
 
-= 1.0.1 =
-* Works with Koncerdiva Core 1.0.1.
-* Homepage "Featured + Grid": the photo now stays inside the page margins.
+**Do I need the plugin?**
+For shows, yes. The theme decides how your site looks, and Koncerdiva Core handles the events, artists and venues. Your shows stay in WordPress even if you change themes later.
 
-= 1.0.0 =
-* First release.
+**Does it sell tickets?**
+It links to the ticket shop you already use. Koncerdiva doesn't take a cut, because it isn't part of the sale.
 
-== Copyright ==
+**Do I need Elementor or another page builder?**
+No. The layouts are ready to use.
 
-Koncerdiva WordPress Theme, Copyright 2026 Koncerdiva
-Koncerdiva is distributed under the terms of the GNU GPL.
+**How do I update?**
+Download the newest zip and upload it the same way. WordPress asks if you want to replace the version you have. Your shows and settings stay.
 
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 2 of the License, or
-(at your option) any later version.
+**Found a bug or have an idea?**
+[Tell us here](https://github.com/koncerdiva-wp/koncerdiva-theme/issues).
 
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU General Public License for more details.
+## License
 
-== Resources ==
-
-Fonts (all bundled in assets/fonts, each with its license file):
-
-* Fraunces, Copyright 2020 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
-  License: SIL Open Font License, 1.1, https://openfontlicense.org
-* Inter, Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
-  License: SIL Open Font License, 1.1, https://openfontlicense.org
-* Oswald, Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
-  License: SIL Open Font License, 1.1, https://openfontlicense.org
-* Playfair Display, Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display)
-  License: SIL Open Font License, 1.1, https://openfontlicense.org
-* Source Sans 3, Copyright Google Inc. / Adobe (https://github.com/adobe-fonts/source-sans)
-  License: SIL Open Font License, 1.1, https://openfontlicense.org
-* Space Grotesk, Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
-  License: SIL Open Font License, 1.1, https://openfontlicense.org
-
-Screenshot images (all from StockSnap.io, released under CC0, https://creativecommons.org/publicdomain/zero/1.0/):
-
-* https://stocksnap.io/photo/liveperformance-audience-CJIKPS1FVB (Max D)
-* https://stocksnap.io/photo/concert-stage-P7JJ4LKNK8 (Marc-Antoine Dépelteau)
-* https://stocksnap.io/photo/people-man-6WUCZ7UF5V (Zachrie Friesen)
-* https://stocksnap.io/photo/music-concert-D14AE6DFF7 (Daniel Ebersole)
-
-Source code: the uncompiled SCSS and JavaScript are included in assets/src.
-They are compiled with @wordpress/scripts (npm run build).
+GPL v2 or later. The bundled fonts have their own open licenses, listed in the theme's `readme.txt`.
