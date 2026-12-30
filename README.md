@@ -60,6 +60,9 @@ No. The layouts are ready to use.
 **How do I update?**
 Download the newest zip and upload it the same way. WordPress asks if you want to replace the version you have. Your shows and settings stay.
 
+**On a Mac, and you got a folder instead of a zip?**
+Safari unpacks zip files by itself, but WordPress needs the zip. Right-click the `koncerdiva` folder and choose **Compress**, or download it with another browser.
+
 **Found a bug or have an idea?**
 [Tell us here](https://github.com/koncerdiva-wp/koncerdiva-theme/issues).
 
